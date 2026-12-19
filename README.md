@@ -1,20 +1,14 @@
-# Zotion
+# Smart Document Management and Publishing System
 
-This project is a simplified clone of the popular productivity application, Notion. It's designed to replicate some of the core features of Notion, providing a platform where users can create, edit, and organize their notes in a flexible and intuitive interface.
+This project is a productivity application. It's designed to provide some core features , providing a platform where users can create, edit, and organize their notes in a flexible and intuitive interface.
 
 It uses Convex as the backend, which is a real-time database that allows for instant data updates. The application also uses Edgestore, a distributed key-value store, to manage the images and files uploaded by the users. The user authentication is handled by Clerk, a secure and scalable user authentication API.
-
-**Note**: This demo runs on Clerk development keys, so user limits apply. For long-term use, see the [installation](#installation) steps below.
-
-## Live
-
-Zotion - [https://zotion-app.vercel.app/](https://zotion-app.vercel.app/)
 
 ## Features
 
 ### Productivity and Organization
 
-- 📝 Notion-style editor for seamless note-taking
+- 📝 Editor for seamless note-taking
 - 📂 Infinite children documents for hierarchical organization
 - 🖐️ Drag-and-drop reordering for intuitive file management
 - ⭐ Pin important documents for quick access
@@ -50,49 +44,3 @@ Zotion - [https://zotion-app.vercel.app/](https://zotion-app.vercel.app/)
 ![Edgestore](https://img.shields.io/badge/Edgestore-a57fff.svg?style=for-the-badge&logo=Edgestore&logoColor=white)
 ![Blocknote](https://img.shields.io/badge/Blocknote-ff8c00.svg?style=for-the-badge&logo=Blocknote&logoColor=white)
 ![dnd-kit](https://img.shields.io/badge/dnd--kit-000000?style=for-the-badge&logo=react&logoColor=white)
-
-## Installation
-
-1. Clone the repository
-2. Install the dependencies
-
-```bash
-npm install
-```
-
-3. Set up the environment variables
-
-Copy `.env.example` to `.env.local`, then fill in the values from Convex and Clerk.
-
-```bash
-# from Convex dashboard
-CONVEX_DEPLOYMENT=
-NEXT_PUBLIC_CONVEX_URL=
-CLERK_JWT_ISSUER_DOMAIN=
-# for deployment
-CONVEX_DEPLOY_KEY=
-
-# from Clerk dashboard
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-
-# from EdgeStore dashboard
-EDGE_STORE_ACCESS_KEY=
-EDGE_STORE_SECRET_KEY=
-```
-
-4. Run Convex
-
-```bash
-npx convex dev
-```
-
-5. Run the development server
-
-```bash
-npm run dev
-```
-
-## Acknowledgements
-
-[CodewithAntonio](https://www.youtube.com/@codewithantonio)
